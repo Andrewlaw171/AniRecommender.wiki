@@ -8,3 +8,5 @@
 `source venv/bin/activate`
 
 `pip install -r requirements.txt`
+
+View README for setup of node.
