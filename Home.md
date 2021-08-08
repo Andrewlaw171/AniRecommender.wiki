@@ -10,3 +10,7 @@
 `pip install -r requirements.txt`
 
 View README for setup of node.
+
+**Running WebApp:**
+
+from my-app: `npm start`
