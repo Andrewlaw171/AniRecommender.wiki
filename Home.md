@@ -1,6 +1,5 @@
-Startup
 
-Setup venv inside AniRec:
+**Setup venv inside AniRec:**
 
 `cd AniRec`
 
